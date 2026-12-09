@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "TPS73733DCQR") (type "KiCad") (uri "C:/Users/Enes/Downloads/TPS73733DCQR") (options "") (descr ""))
+	(lib (name "ESP32-WROVER-B") (type "KiCad") (uri "C:/Users/Enes/Downloads/ESP32-WROVER-B") (options "") (descr ""))
+)
